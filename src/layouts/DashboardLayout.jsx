@@ -1,10 +1,12 @@
 import React from 'react';
 import { Outlet, NavLink } from 'react-router-dom';
-import { LayoutDashboard, BookOpen, ClipboardList, Library, User, Menu } from 'lucide-react';
+import { LayoutDashboard, BookOpen, ClipboardList, Library, User, Menu, Sparkles, History } from 'lucide-react';
 
 function DashboardLayout() {
   const navItems = [
     { path: '/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
+    { path: '/analyze', icon: Sparkles, label: 'JD Analysis' },
+    { path: '/history', icon: History, label: 'History' },
     { path: '/practice', icon: BookOpen, label: 'Practice' },
     { path: '/assessments', icon: ClipboardList, label: 'Assessments' },
     { path: '/resources', icon: Library, label: 'Resources' },

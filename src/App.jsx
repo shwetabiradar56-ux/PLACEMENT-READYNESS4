@@ -7,6 +7,9 @@ import Practice from './pages/Practice';
 import Assessments from './pages/Assessments';
 import Resources from './pages/Resources';
 import Profile from './pages/Profile';
+import JDAnalysis from './pages/JDAnalysis';
+import Results from './pages/Results';
+import HistoryPage from './pages/History';
 
 function App() {
   return (
@@ -28,6 +31,15 @@ function App() {
         </Route>
         <Route path="/profile" element={<DashboardLayout />}>
           <Route index element={<Profile />} />
+        </Route>
+        <Route path="/analyze" element={<DashboardLayout />}>
+          <Route index element={<JDAnalysis />} />
+        </Route>
+        <Route path="/results" element={<DashboardLayout />}>
+          <Route index element={<Results />} />
+        </Route>
+        <Route path="/history" element={<DashboardLayout />}>
+          <Route index element={<HistoryPage />} />
         </Route>
       </Routes>
     </Router>
